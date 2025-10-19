@@ -21,5 +21,15 @@ const applyBtn = document.getElementById('apply');
 const rowCont = document.querySelector('.row');
 
 
-message.textContent = "Please pick a color";
+message.textContent = "Please pick a color and size";
+
+applyBtn.addEventListener('click', (e) => {
+    let color = colorInput.value;
+    let number = Number(sizeInput.value);
+    console.log(number);
+    heading.style.color = color;
+    heading.style.fontSize = number + 'px';
+    message.textContent = `You changed color to ${color} and size to ${number} px`;
+
+});
 
